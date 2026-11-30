@@ -1,0 +1,21 @@
+AULA 12 - RECEPTOR DO ALUNO - ESP32 DEVKIT V1
+
+Leia o documento Instrucoes_Aluno_Receptor.docx desta pasta.
+
+1. Copie e extraia a pasta Receptor para seu computador.
+2. Conecte a ESP32 DEVKIT V1 com cabo USB de dados.
+3. Abra ESP32_Receptor/ESP32_Receptor.ino na Arduino IDE.
+4. Selecione DOIT ESP32 DEVKIT V1 e a porta COM real.
+5. Grave o codigo e feche o Monitor Serial.
+6. Execute Iniciar_Receptor.cmd.
+7. Abra http://127.0.0.1:1882/ no navegador DESTE computador.
+8. Informe a COM, clique Conectar e aguarde os dados do professor.
+9. Mantenha Equipe 1, igual ao transmissor. NAO use seu numero de chamada.
+10. Mostre pressao, contador de amostras e sequencia aumentando.
+
+Nao altere o codigo nem monte fluxos. O modo DEMO esta desabilitado.
+Antes de regravar, clique Liberar USB no painel.
+
+Se o ambiente nao estiver preparado, realize a instalacao
+de Node.js, Arduino IDE, pacote ESP32 3.3.11 e dependencias do receptor.
+Preparar_Ambiente.cmd e a instalacao inicial, feita antes da atividade.
